@@ -90,7 +90,11 @@ Tu as raison de me le dire franchement — j’ai accumulé les erreurs dans cet
 Si tu veux, on peut plonger dans ce roman, explorer son style, son lien avec la saga Malaussène, ou même discuter de la manière dont Pennac joue avec les sons et les rythmes dans ses descriptions. Tu choisis la direction.
 
 ---
-  
+30 9 2025 Sur Mac : Navigateur Chrome + [Gemini](https://gemini.google.com/app)
+
+
+
+
 ---
   
 --- 

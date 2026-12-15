@@ -1,9 +1,20 @@
 ---
-title: Contact
+title: "Contact"
 order: 3
+in_menu: true
 ---
+email : [gerard.paresys@free.fr](mailto:gerard.paresys@free.fr)
 
-L'Échappée Belle est actuellement composée de 6 membres.
+<a href="https://gerardparesys.github.io/lepaysagesonoredanslalitterature/" target="_blank" >Le paysage sonore dans la littérature
+</a>
 
-Pour nous contacter : [coucou@lechappeebelle.team](mailto:coucou@lechappeebelle.team)
-`
+<a href="https://gerardparesys.github.io/paysage-sonore---soundscape/" target="_blank" >Paysage Sonore - Soundscape
+</a>
+
+<a href="https://soundcloud.com/gerard-paresys" target="_blank" >SoundCloud</a>
+
+<a href="http://gerard.paresys.free.fr" target="_blank" >Site</a>
+
+<a href="https://github.com/gerardparesys" target="_blank" >GitHub</a>
+
+Site réalisé par Gérard Parésys avec <a href="https://scribouilli.org/philosophie.html" target="_blank" >Scribouilli</a> et la police de caractères <a href="http://www.luciole-vision.com/fr/index.html" target="_blank" >Luciole</a> 

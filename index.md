@@ -7,6 +7,9 @@ in_menu: true
 <br>
 Je suis passionné par les paysages sonores ( voir : [Contact](https://exemple.com) ).
 
+[Contact](https://exemple.com)  
+[Contact](contact.html)
+
 Ce site raconte mes expériences avec diverses "Intelligences Artificielles" à la recherche d'informations sur des paysages sonores décrits dans la littérature.
 
 ---

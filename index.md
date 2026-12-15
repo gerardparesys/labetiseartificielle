@@ -7,16 +7,19 @@ in_menu: true
 <br>
 Je suis passionné par les paysages sonores (voir : [Contact](contact.html)).
 
-[Contact](https://exemple.com)  
-[Contact](contact.html)
+Ce site raconte mes expériences avec diverses "Intelligences Artificielles" (IA) à la recherche d'informations sur des paysages sonores décrits dans la littérature.
 
-Ce site raconte mes expériences avec diverses "Intelligences Artificielles" à la recherche d'informations sur des paysages sonores décrits dans la littérature.
-
+J'ai interrogé plusieurs IA au sujet d'une phrase étonnante de Daniel Pennac extraite de son roman "Mon assasin" sorti en 2024 :
+"Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement."
 ---
+En rouge mes questions.
+En bleu les réponses des IA`.
 
 30 9 2025 Sur Mac : Navigateur Edge + Microsoft Copilot
 
+<span style="color: rgb(255, 0, 0);">
 Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement."?
+</span>
 
 La phrase « Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement. » est tirée du roman Zazie dans le métro de Raymond Queneau. Ce livre, publié en 1959, est célèbre pour son style inventif, son humour et son utilisation audacieuse du langage parlé et argotique. Queneau y explore les jeux de mots, les sonorités et les rythmes, comme le montre parfaitement cette phrase qui évoque le bruit d’un métro s’arrêtant.
 

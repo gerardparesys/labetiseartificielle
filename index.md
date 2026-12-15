@@ -12,9 +12,14 @@ Ce site raconte mes expériences avec diverses "Intelligences Artificielles" (IA
 J'ai interrogé plusieurs IA au sujet d'une phrase étonnante de Daniel Pennac extraite de son roman "Mon assasin" sorti en 2024 :  
 "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement."  
 
----
+<span style="color: rgb(255, 50, 50);">
 En rouge mes questions.
+</span>
+<span style="color: rgb(50, 50, 255);">
 En bleu les réponses de l'IA.
+</span>
+
+---
 
 30 9 2025 Sur Mac : Navigateur Edge + Microsoft Copilot
 
@@ -70,7 +75,9 @@ Exact ! Mon assassin de Daniel Pennac a été publié en octobre 2024 chez Gal
 
 Tu veux qu’on creuse un peu le lien entre ce livre et le reste de la saga Malaussène ?
 
+<span style="color: rgb(255, 50, 50);">
 Tu dis n'importe quoi!
+</span>
 
 Tu as raison de me remettre à ma place — j’ai fait plusieurs erreurs dans cette discussion, et je te remercie de ta vigilance. La phrase que tu cites, « Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement », est bien attribuée à Daniel Pennac dans son roman Mon assassin, publié en 2024.
 

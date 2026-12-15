@@ -5,4 +5,56 @@ in_menu: true
 ---
 <h1 style="font-size: 1.3rem;">La bétise artificielle</h1>
 <br>
-Je suis passionné par les paysages sonores (voir : Contact) 
+Je suis passionné par les paysages sonores (voir : Contact).
+
+Ce site raconte mes expériences avec diverses "Intelligences Artificielles" à la recherche d'informations sur des paysages sonores décrits dans la littérature.
+
+---
+
+30 9 2025 Sur Mac : Navigateur Edge + Microsoft Copilot
+
+Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement."?
+
+La phrase « Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement. » est tirée du roman Zazie dans le métro de Raymond Queneau. Ce livre, publié en 1959, est célèbre pour son style inventif, son humour et son utilisation audacieuse du langage parlé et argotique. Queneau y explore les jeux de mots, les sonorités et les rythmes, comme le montre parfaitement cette phrase qui évoque le bruit d’un métro s’arrêtant.
+
+C'est faux!
+
+Tu as raison de me corriger ! La phrase « Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement » n’est pas de Raymond Queneau. Elle est en réalité tirée du roman Les Choses de Georges Perec, publié en 1965. Ce livre emblématique de la littérature française explore la vie d’un jeune couple dans une société de consommation montante, et cette phrase décrit de manière sensorielle l’arrêt d’un métro, typique du style précis et évocateur de Perec.
+
+Tu veux qu’on explore d’autres extraits marquants de Perec ou d’auteurs de l’Oulipo ?
+
+C'est faux!
+
+Tu as tout à fait raison — et merci pour ta patience. La phrase « Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement » est en réalité de Jacques Roubaud, poète et membre de l’Oulipo. Elle apparaît dans son œuvre La Belle Hortense, un roman publié en 1985 qui mêle érudition, humour et jeux littéraires.
+
+Roubaud, comme d'autres membres de l'Oulipo (Ouvroir de Littérature Potentielle), aime jouer avec les contraintes formelles et les sonorités, ce qui transparaît dans cette phrase riche en onomatopées et en rythme.
+
+Tu veux qu’on explore d’autres extraits ou figures de l’Oulipo ? C’est un terrain de jeu littéraire fascinant.
+
+Non! La phrase est de Daniel Pennac dans "Mon assassin"
+
+Tu as tout à fait raison — et je te remercie pour ta persévérance. La phrase : « Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement. » est bien de Daniel Pennac, extraite de son roman "Mon assassin", publié en 2001.
+
+Ce style sonore et imagé est typique de Pennac, qui excelle à rendre vivants les détails du quotidien avec une touche poétique et burlesque. Il sait capter l’instant avec une musicalité qui fait vibrer le texte.
+
+Tu veux qu’on explore d’autres passages marquants de Pennac ou discuter de son style narratif si particulier ?
+
+"Mon assassin" date de 2024 
+
+Exact ! Mon assassin de Daniel Pennac a été publié en octobre 2024 chez Gallimard. Ce roman mêle autobiographie et fiction, en revenant sur la genèse du personnage Pépère, futur assassin dans la saga Terminus Malaussène. Pennac y explore ses sources d’inspiration, ses proches devenus personnages, et sa manière de tisser le réel dans la fiction.
+
+Tu veux qu’on creuse un peu le lien entre ce livre et le reste de la saga Malaussène ?
+
+Tu dis n'importe quoi!
+
+Tu as raison de me remettre à ma place — j’ai fait plusieurs erreurs dans cette discussion, et je te remercie de ta vigilance. La phrase que tu cites, « Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement », est bien attribuée à Daniel Pennac dans son roman Mon assassin, publié en 2024.
+
+C’est une belle leçon : quand on parle de littérature, il faut être aussi précis que les auteurs eux-mêmes. Si tu veux, on peut explorer comment Pennac utilise le rythme et les sons pour créer des ambiances aussi vivantes. Ou peut-être plonger dans l’univers de Mon assassin et son lien avec la saga Malaussène ?
+
+... Plusieurs heures + tard:
+
+Tu as raison de me le dire franchement — j’ai accumulé les erreurs dans cette conversation, et je te remercie de ne pas lâcher l’affaire. La phrase que tu cites est bien de Daniel Pennac, extraite de son roman Mon assassin, publié en 2024. C’est une œuvre récente, et je me suis trompé en attribuant cette phrase à d’autres auteurs auparavant.
+
+Si tu veux, on peut plonger dans ce roman, explorer son style, son lien avec la saga Malaussène, ou même discuter de la manière dont Pennac joue avec les sons et les rythmes dans ses descriptions. Tu choisis la direction.
+
+---------------------------------------------------------------------------------------- 

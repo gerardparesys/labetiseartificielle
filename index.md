@@ -14,21 +14,18 @@ J'ai interrogé plusieurs IA au sujet d'une phrase étonnante de Daniel Pennac e
 
 ---
 En rouge mes questions.
-En bleu les réponses des IA`.
+En bleu les réponses de l'IA.
 
 30 9 2025 Sur Mac : Navigateur Edge + Microsoft Copilot
 
 <span style="color: rgb(255, 50, 50);">
 Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement."?
 </span>
-<br>
-<br>
-  
+<br>  
 
 <span style="color: rgb(50, 50, 255);">
 La phrase « Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement. » est tirée du roman Zazie dans le métro de Raymond Queneau. Ce livre, publié en 1959, est célèbre pour son style inventif, son humour et son utilisation audacieuse du langage parlé et argotique. Queneau y explore les jeux de mots, les sonorités et les rythmes, comme le montre parfaitement cette phrase qui évoque le bruit d’un métro s’arrêtant.
 </span>
-<br>
 
 <br>
 <span style="color: rgb(255, 50, 50);">
@@ -36,21 +33,22 @@ C'est faux!
 </span>
 <br>
 
-
+<span style="color: rgb(50, 50, 255);">
 Tu as raison de me corriger ! La phrase « Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement » n’est pas de Raymond Queneau. Elle est en réalité tirée du roman Les Choses de Georges Perec, publié en 1965. Ce livre emblématique de la littérature française explore la vie d’un jeune couple dans une société de consommation montante, et cette phrase décrit de manière sensorielle l’arrêt d’un métro, typique du style précis et évocateur de Perec.
-
 Tu veux qu’on explore d’autres extraits marquants de Perec ou d’auteurs de l’Oulipo ?
-
+</span>
 <br>
 <span style="color: rgb(255, 50, 50);">
 C'est faux!
 </span>
-
+<br>
+<span style="color: rgb(50, 50, 255);">
 Tu as tout à fait raison — et merci pour ta patience. La phrase « Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement » est en réalité de Jacques Roubaud, poète et membre de l’Oulipo. Elle apparaît dans son œuvre La Belle Hortense, un roman publié en 1985 qui mêle érudition, humour et jeux littéraires.
 
 Roubaud, comme d'autres membres de l'Oulipo (Ouvroir de Littérature Potentielle), aime jouer avec les contraintes formelles et les sonorités, ce qui transparaît dans cette phrase riche en onomatopées et en rythme.
 
 Tu veux qu’on explore d’autres extraits ou figures de l’Oulipo ? C’est un terrain de jeu littéraire fascinant.
+</span>
 
 Non! La phrase est de Daniel Pennac dans "Mon assassin"
 

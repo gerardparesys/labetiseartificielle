@@ -27,6 +27,7 @@ Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobili
 La phrase « Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement. » est tirée du roman Zazie dans le métro de Raymond Queneau. Ce livre, publié en 1959, est célèbre pour son style inventif, son humour et son utilisation audacieuse du langage parlé et argotique. Queneau y explore les jeux de mots, les sonorités et les rythmes, comme le montre parfaitement cette phrase qui évoque le bruit d’un métro s’arrêtant.
 </span>
 <br>
+<br>
 <span style="color: rgb(255, 50, 50);">
 C'est faux!
 </span>
@@ -41,6 +42,7 @@ Tu veux qu’on explore d’autres extraits marquants de Perec ou d’auteurs de
 <span style="color: rgb(255, 50, 50);">
 C'est faux!
 </span>
+<br>
 <br>
 <span style="color: rgb(50, 50, 255);">
 Tu as tout à fait raison — et merci pour ta patience. La phrase « Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement » est en réalité de Jacques Roubaud, poète et membre de l’Oulipo. Elle apparaît dans son œuvre La Belle Hortense, un roman publié en 1985 qui mêle érudition, humour et jeux littéraires.
@@ -60,7 +62,9 @@ Ce style sonore et imagé est typique de Pennac, qui excelle à rendre vivants l
 
 Tu veux qu’on explore d’autres passages marquants de Pennac ou discuter de son style narratif si particulier ?
 
+<span style="color: rgb(255, 50, 50);">
 "Mon assassin" date de 2024 
+</span>
 
 Exact ! Mon assassin de Daniel Pennac a été publié en octobre 2024 chez Gallimard. Ce roman mêle autobiographie et fiction, en revenant sur la genèse du personnage Pépère, futur assassin dans la saga Terminus Malaussène. Pennac y explore ses sources d’inspiration, ses proches devenus personnages, et sa manière de tisser le réel dans la fiction.
 
@@ -78,4 +82,8 @@ Tu as raison de me le dire franchement — j’ai accumulé les erreurs dans cet
 
 Si tu veux, on peut plonger dans ce roman, explorer son style, son lien avec la saga Malaussène, ou même discuter de la manière dont Pennac joue avec les sons et les rythmes dans ses descriptions. Tu choisis la direction.
 
----------------------------------------------------------------------------------------- 
+---
+  
+---
+  
+--- 

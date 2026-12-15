@@ -51,9 +51,7 @@ C'est faux!
 <br>
 <span style="color: rgb(50, 50, 255);">
 Tu as tout à fait raison — et merci pour ta patience. La phrase « Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement » est en réalité de Jacques Roubaud, poète et membre de l’Oulipo. Elle apparaît dans son œuvre La Belle Hortense, un roman publié en 1985 qui mêle érudition, humour et jeux littéraires.
-
 Roubaud, comme d'autres membres de l'Oulipo (Ouvroir de Littérature Potentielle), aime jouer avec les contraintes formelles et les sonorités, ce qui transparaît dans cette phrase riche en onomatopées et en rythme.
-
 Tu veux qu’on explore d’autres extraits ou figures de l’Oulipo ? C’est un terrain de jeu littéraire fascinant.
 </span>
 
@@ -61,19 +59,23 @@ Tu veux qu’on explore d’autres extraits ou figures de l’Oulipo ? C’est
 Non! La phrase est de Daniel Pennac dans "Mon assassin"
 </span>
 
+<span style="color: rgb(50, 50, 255);">
 Tu as tout à fait raison — et je te remercie pour ta persévérance. La phrase : « Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement. » est bien de Daniel Pennac, extraite de son roman "Mon assassin", publié en 2001.
 
 Ce style sonore et imagé est typique de Pennac, qui excelle à rendre vivants les détails du quotidien avec une touche poétique et burlesque. Il sait capter l’instant avec une musicalité qui fait vibrer le texte.
 
 Tu veux qu’on explore d’autres passages marquants de Pennac ou discuter de son style narratif si particulier ?
+</span>
 
 <span style="color: rgb(255, 50, 50);">
 "Mon assassin" date de 2024 
 </span>
 
+<span style="color: rgb(50, 50, 255);">
 Exact ! Mon assassin de Daniel Pennac a été publié en octobre 2024 chez Gallimard. Ce roman mêle autobiographie et fiction, en revenant sur la genèse du personnage Pépère, futur assassin dans la saga Terminus Malaussène. Pennac y explore ses sources d’inspiration, ses proches devenus personnages, et sa manière de tisser le réel dans la fiction.
 
 Tu veux qu’on creuse un peu le lien entre ce livre et le reste de la saga Malaussène ?
+</span>
 
 <span style="color: rgb(255, 50, 50);">
 Tu dis n'importe quoi!

@@ -5,7 +5,7 @@ in_menu: true
 ---
 <h1 style="font-size: 1.3rem;">La bétise artificielle</h1>
 <br>
-Je suis passionné par les paysages sonores (voir : Contact).
+Je suis passionné par les paysages sonores ( voir : [Contact](https://exemple.com) ).
 
 Ce site raconte mes expériences avec diverses "Intelligences Artificielles" à la recherche d'informations sur des paysages sonores décrits dans la littérature.
 

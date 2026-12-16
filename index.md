@@ -21,7 +21,7 @@ En bleu les réponses de l'IA.
 
 ---
 
-30 septembre 2025 Sur Mac : Navigateur Edge + Microsoft Copilot
+30 septembre 2025 Sur Mac : Navigateur Edge + [Microsoft Copilot](https://copilot.cloud.microsoft/){:target="_blank"}
 
 <span style="color: rgb(255, 50, 50);">
 Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement."?
@@ -98,7 +98,7 @@ Tu as raison de me le dire franchement — j’ai accumulé les erreurs dans cet
 J'abrège...
 
 ---
-30 septembre 2025 Sur Mac : Navigateur Chrome + [Gemini](https://gemini.google.com/app)
+30 septembre 2025 Sur Mac : Navigateur Chrome + [Gemini](https://gemini.google.com/app){:target="_blank"}
 
 <span style="color: rgb(255, 50, 50);">
 Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement."?
@@ -198,16 +198,26 @@ En fait, il y a deux dates importantes pour le titre "Mon assassin" de Daniel Pe
 J'abrège,...
 
 ---
-2 octobre 2025 Sur Mac : Navigateur Chrome + ChatGPT Free 
-https://chatgptfree.ai/
+2 octobre 2025 Sur Mac : Navigateur Chrome + [ChatGPT Free](https://chatgptfree.ai/){:target="_blank"}
 
-Qui a écrit : "Ça freine, ça chuinte, ça crisse, ça siffle, ça s'immobilise dans un dernier éternité."?
+<span style="color: rgb(255, 50, 50);">
+Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement."?
+</span>
+<br>
 
+<span style="color: rgb(50, 50, 255);">
 L'extrait « Ça freine, ça chuinte, ça crisse, ça siffle, ça s'immobilise dans un dernier éternuement » est attribué à l'écrivain français Georges Simenon.
+</span>
+<br>
 
+<span style="color: rgb(255, 50, 50);">
 Non! La phrase est de Daniel Pennac dans "Mon assassin"
+</span>
+<br>
 
+<span style="color: rgb(50, 50, 255);">
 Je vous remercie pour la correction. En effet, cette phrase est tirée de « Mon assassin » de Daniel Pennac.
-
+</span>
+<br>
 
 --- 

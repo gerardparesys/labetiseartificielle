@@ -23,6 +23,8 @@ in_menu: true
 "ChatGPT est une IA, et peut se tromper."
 
 --- 
+[mistral.ai](https://chat.mistral.ai/){:target="_blank"} (16 décembre 2026) :   
+"Vibe peut faire des erreurs. Vérifiez les réponses."
    
 ---
 

@@ -222,6 +222,41 @@ Je vous remercie pour la correction. En effet, cette phrase est tirée de « Mon
 <br>
 
 --- 
+2 octobre 2025 Sur Mac : Navigateur Chrome + [deepinfra](https://deepinfra.com/chat){:target="_blank"}
+-> Llama 4 Maverick Turbo
+
+<span style="color: rgb(255, 50, 50);">
+Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement."?
+</span>
+<br>
+
+<span style="color: rgb(50, 50, 255);">
+La phrase "Ça freine, ça chuinte, ça crisse, ça siffle, ça s'immobilise dans un dernier éternuement." est attribuée à J.M.G. Le Clézio, un écrivain français lauréat du prix Nobel de littérature en 2008. Cette phrase est notamment célèbre pour son utilisation dans l'œuvre de Le Clézio, même si je ne peux pas identifier précisément l'œuvre sans plus de contexte. Elle illustre son style unique et sa capacité à décrire des scènes avec une grande vivacité et une utilisation créative de la langue française.
+</span>
+<br>
+
+<span style="color: rgb(255, 50, 50);">
+Non! La phrase est de Daniel Pennac dans "Mon assassin"
+</span>
+<br>
+
+<span style="color: rgb(50, 50, 255);">
+Vous avez tout à fait raison ! La phrase "Ça freine, ça chuinte, ça crisse, ça siffle, ça s'immobilise dans un dernier éternuement." est effectivement issue du roman "La Fée carabine" n'est pas correct, mais "Mon assassin" est un roman de Daniel Pennac, publié en 2017 (dans certaines éditions le titre est légèrement différent mais "Mon assassin" est bien de Pennac). C'est une belle illustration de son style et de son humour.
+Je vous remercie de me corriger ! J'ai appris quelque chose de nouveau aujourd'hui.
+</span>
+<br>
+
+<span style="color: rgb(255, 50, 50);">
+"Mon assassin" date de 2024
+</span>
+<br>
+
+<span style="color: rgb(50, 50, 255);">
+Je m'excuse pour l'erreur ! Vous avez raison, "Mon assassin" de Daniel Pennac date de 2024, ce qui signifie que ce roman est relativement récent. Je vais m'assurer de mettre à jour mes connaissances pour refléter cette information.
+Merci encore pour la correction ! Je suis là pour apprendre et améliorer mes connaissances.
+</span>
+<br>
+
 --- 
 --- 
 Conclusion
@@ -232,21 +267,21 @@ Les IA ont attribuées la citation :
 Raymond Queneau        Zazie dans le métro   
 Georges Perec              Les Choses   
 Jacques Roubaud          La Belle Hortense   
-Jean-Claude Mourlevat  L'enfant Océan
-Daniel Pennac              Comme un roman
-Saint-Exupéry              Vol de nuit
-Marcel Pagnol              La Gloire de mon père
-Daniel Pennac              La Petite Marchande de prose
-Georges Simenon          ?  
-Boris Vian                   L’Écume des jours
-J.M.G. Le Clézio            ?
-Georges Perec              La Vie mode d’emploi
-Daniel Pennac              Mon frère
-Yvan Pommaux            John Chatterton détective
-Céline                         Voyage au bout de la nuit
-Émile Zola                   La Bête humaine
-Raymond M. Schafer     Le Paysage sonore : Le monde comme musique
-et
-Daniel Pennac            Mon assassin
+Jean-Claude Mourlevat  L'enfant Océan   
+Daniel Pennac              Comme un roman   
+Saint-Exupéry              Vol de nuit   
+Marcel Pagnol              La Gloire de mon père   
+Daniel Pennac              La Petite Marchande de prose   
+Georges Simenon          ?    
+Boris Vian                   L’Écume des jours   
+J.M.G. Le Clézio            ?   
+Georges Perec              La Vie mode d’emploi   
+Daniel Pennac              Mon frère   
+Yvan Pommaux            John Chatterton détective   
+Céline                         Voyage au bout de la nuit   
+Émile Zola                   La Bête humaine   
+Raymond M. Schafer     Le Paysage sonore : Le monde comme musique   
+et   
+Daniel Pennac            Mon assassin   
 
 --- 

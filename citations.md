@@ -19,7 +19,8 @@ in_menu: true
 
 --- 
 [ChatGPT](https://chatgpt.com/) (16 décembre 2026) :   
-"ChatGPT peut faire des erreurs. Vérifiez les informations importantes."
+"ChatGPT peut faire des erreurs. Vérifiez les informations importantes."   
+"ChatGPT est une IA, et peut se tromper."
 
 --- 
    

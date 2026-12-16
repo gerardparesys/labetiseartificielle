@@ -19,4 +19,10 @@ Gemini (16 décembre 2026) :
 --- 
 
 ChatGPT (16 décembre 2026) :   
-"ChatGPT peut faire des erreurs. Vérifiez les informations importantes." 
+"ChatGPT peut faire des erreurs. Vérifiez les informations importantes."
+
+--- 
+
+---
+
+--- 

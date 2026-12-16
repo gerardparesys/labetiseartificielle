@@ -321,6 +321,38 @@ Pourriez-vous me préciser dans quel contexte vous avez rencontré cette phrase 
 <br>
 
 ---
+18 juin 2026 J'essaie une 3e fois sur Mac : Navigateur Chrome + [Gemini](https://gemini.google.com/app){:target="_blank"}
+
+<span style="color: rgb(255, 50, 50);">
+Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement."?
+</span>
+<br>
+
+<span style="color: rgb(50, 50, 255);">
+Cette phrase a été écrite par l'écrivain et illustrateur français Yvan Pommaux.
+Elle est tirée de son célèbre album de littérature jeunesse John Chatterton détective, publié en 1993, qui parodie brillamment les codes du film noir et du roman policier. La phrase décrit l'arrivée d'un train ou d'un bus au tout début de l'enquête.
+</span>
+<br>
+
+<span style="color: rgb(255, 50, 50);">
+C'est faux!
+</span>
+<br>
+
+<span style="color: rgb(50, 50, 255);">
+Au temps pour moi, vous avez totalement raison ! Je me suis trompé en vous attribuant cette citation à Yvan Pommaux lors de ma précédente réponse.
+</span>
+<br>
+
+<span style="color: rgb(255, 50, 50);">
+Cette phrase a été écrite par Daniel Pennac.
+</span>
+<br>
+
+<span style="color: rgb(50, 50, 255);">
+Elle figure dans son roman Mon assassin, publié en 2024 chez Gallimard. L'auteur y évoque les souvenirs d'enfance du personnage de "l'enfant Lassalve" (qui deviendra le célèbre Pépère de la saga Malaussène) et décrit ici de manière très sonore l'arrivée du train en gare de l'Est.
+</span>
+<br>
 
 ---
 

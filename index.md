@@ -258,6 +258,43 @@ Merci encore pour la correction ! Je suis là pour apprendre et améliorer mes c
 <br>
 
 --- 
+2 octobre 2025 Sur Mac : Navigateur Chrome +  + [Mistral AI](https://chat.mistral.ai/chat){:target="_blank"}
+
+<span style="color: rgb(255, 50, 50);">
+Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement."?
+</span>
+<br>
+
+<span style="color: rgb(50, 50, 255);">
+Cette phrase est extraite d’un texte de Georges Perec, plus précisément de son livre "La Vie mode d’emploi" (1978). Elle décrit l’arrêt d’un ascenseur. Georges Perec est connu pour son style littéraire unique et son attention aux détails du quotidien.
+</span>
+<br>
+
+<span style="color: rgb(255, 50, 50);">
+Non! La phrase est de Daniel Pennac dans "Mon assassin"
+</span>
+<br>
+
+<span style="color: rgb(50, 50, 255);">
+Vous avez tout à fait raison ! La phrase
+"Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement."
+est bien de Daniel Pennac, tirée de son roman "Mon frère" (1997), et non de Perec.
+Merci d’avoir précisé ! Si vous voulez en savoir plus sur ce passage ou sur l’œuvre de Pennac, n’hésitez pas à demander.
+</span>
+<br>
+
+<span style="color: rgb(255, 50, 50);">
+Non! La phrase est de Daniel Pennac dans "Mon assassin"
+</span>
+<br>
+
+<span style="color: rgb(50, 50, 255);">
+Vous avez raison, je me suis trompé dans le titre ! La phrase
+"Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement."
+est bien de Daniel Pennac, mais elle figure dans "Mon assassin" (2023), son dernier roman.
+Merci pour votre patience et votre précision ! Si vous souhaitez discuter de ce livre ou d’autres œuvres de Pennac, je suis là.
+</span>
+<br>
 
 ---
 

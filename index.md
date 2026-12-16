@@ -21,7 +21,7 @@ En bleu les réponses de l'IA.
 
 ---
 
-30 9 2025 Sur Mac : Navigateur Edge + Microsoft Copilot
+30 septembre 2025 Sur Mac : Navigateur Edge + Microsoft Copilot
 
 <span style="color: rgb(255, 50, 50);">
 Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement."?
@@ -98,7 +98,7 @@ Tu as raison de me le dire franchement — j’ai accumulé les erreurs dans cet
 J'abrège...
 
 ---
-30 9 2025 Sur Mac : Navigateur Chrome + [Gemini](https://gemini.google.com/app)
+30 septembre 2025 Sur Mac : Navigateur Chrome + [Gemini](https://gemini.google.com/app)
 
 <span style="color: rgb(255, 50, 50);">
 Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement."?

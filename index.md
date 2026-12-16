@@ -198,4 +198,16 @@ En fait, il y a deux dates importantes pour le titre "Mon assassin" de Daniel Pe
 J'abrège,...
 
 ---
+2 octobre 2025 Sur Mac : Navigateur Chrome + ChatGPT Free 
+https://chatgptfree.ai/
+
+Qui a écrit : "Ça freine, ça chuinte, ça crisse, ça siffle, ça s'immobilise dans un dernier éternité."?
+
+L'extrait « Ça freine, ça chuinte, ça crisse, ça siffle, ça s'immobilise dans un dernier éternuement » est attribué à l'écrivain français Georges Simenon.
+
+Non! La phrase est de Daniel Pennac dans "Mon assassin"
+
+Je vous remercie pour la correction. En effet, cette phrase est tirée de « Mon assassin » de Daniel Pennac.
+
+
 --- 

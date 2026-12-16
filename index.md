@@ -272,6 +272,7 @@ Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobili
 
 <span style="color: rgb(50, 50, 255);">
 ... We can say "C’est René Goscinny, dans Les Vacances du petit Nicolas (illustré par Sempé)." If title wrong, maybe just author. But include likely. Need final in French.
+<br>
 C’est René Goscinny, dans Les Vacances du petit Nicolas (illustré par Jean-Jacques Sempé).
 </span>
 <br>

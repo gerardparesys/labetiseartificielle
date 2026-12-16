@@ -145,7 +145,7 @@ J'abrège, c'est faux...
 
 
 ---
-2 octobre 2025 Je réessaie sur Mac : Navigateur Chrome + [Gemini](https://gemini.google.com/app)
+2 octobre 2025 Je réessaie sur Mac : Navigateur Chrome + [Gemini](https://gemini.google.com/app){:target="_blank"}
 
 <span style="color: rgb(255, 50, 50);">
 Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement."?

@@ -9,7 +9,7 @@ Je suis passionné par les paysages sonores (voir : [Contact](contact.html)).
 
 Ce site raconte mes expériences avec diverses "Intelligences Artificielles" (IA) à la recherche d'informations sur des paysages sonores décrits dans la littérature.
 
-J'ai interrogé plusieurs IA au sujet d'une phrase étonnante de Daniel Pennac lue dans son roman "Mon assasin" sorti en 2024. Cette phrase décrit l'arrivée d'un train gare de l'est à Paris :  
+J'ai interrogé plusieurs IA au sujet d'une phrase étonnante de Daniel Pennac lue dans son roman "Mon assasin" sorti en 2024. Cette phrase décrit l'arrivée d'un train gare de l'Est à Paris :  
 "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement."  
 
 <span style="color: rgb(255, 50, 50);">

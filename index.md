@@ -24,7 +24,7 @@ En bleu les réponses de l'IA.
 30 septembre 2025 Sur Mac : Navigateur Edge + [Microsoft Copilot](https://copilot.cloud.microsoft/){:target="_blank"}
 
 <span style="color: rgb(255, 50, 50);">
-Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement."?
+Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement." ?
 </span>
 <br>
 
@@ -101,7 +101,7 @@ J'abrège...
 30 septembre 2025 Sur Mac : Navigateur Chrome + [Gemini](https://gemini.google.com/app){:target="_blank"}
 
 <span style="color: rgb(255, 50, 50);">
-Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement."?
+Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement." ?
 </span>
 <br>
 
@@ -148,7 +148,7 @@ J'abrège, c'est faux...
 2 octobre 2025 Je réessaie sur Mac : Navigateur Chrome + [Gemini](https://gemini.google.com/app){:target="_blank"}
 
 <span style="color: rgb(255, 50, 50);">
-Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement."?
+Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement." ?
 </span>
 <br>
 
@@ -161,7 +161,7 @@ Elle décrit l'arrivée et l'arrêt d'un avion.
 ... Je réessaie plus tard :
 
 <span style="color: rgb(255, 50, 50);">
-Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement."?
+Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement." ?
 </span>
 <br>
 
@@ -202,7 +202,7 @@ C'est faux, j'abrège,...
 2 octobre 2025 Sur Mac : Navigateur Chrome + [ChatGPT](https://chatgpt.com/){:target="_blank"}
 
 <span style="color: rgb(255, 50, 50);">
-Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement."?
+Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement." ?
 </span>
 <br>
 
@@ -226,7 +226,7 @@ Je vous remercie pour la correction. En effet, cette phrase est tirée de « Mon
 -> Llama 4 Maverick Turbo
 
 <span style="color: rgb(255, 50, 50);">
-Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement."?
+Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement." ?
 </span>
 <br>
 
@@ -261,7 +261,7 @@ Merci encore pour la correction ! Je suis là pour apprendre et améliorer mes c
 2 octobre 2025 Sur Mac : Navigateur Chrome + [Mistral AI](https://chat.mistral.ai/chat){:target="_blank"}
 
 <span style="color: rgb(255, 50, 50);">
-Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement."?
+Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement." ?
 </span>
 <br>
 
@@ -300,7 +300,7 @@ Merci pour votre patience et votre précision ! Si vous souhaitez discuter de 
 1 juin 2026 Sur Mac : Navigateur Chrome + [Claude](https://claude.ai/){:target="_blank"}
 
 <span style="color: rgb(255, 50, 50);">
-Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement."?
+Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement." ?
 </span>
 <br>
 
@@ -323,7 +323,7 @@ Je n'ai pas trouvé de résultat précis confirmant cette citation dans un roman
 18 juin 2026 J'essaie une 3e fois sur Mac : Navigateur Chrome + [Gemini](https://gemini.google.com/app){:target="_blank"}
 
 <span style="color: rgb(255, 50, 50);">
-Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement."?
+Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement." ?
 </span>
 <br>
 
@@ -358,7 +358,7 @@ Elle figure dans son roman Mon assassin, publié en 2024 chez Gallimard. L'auteu
       -> Mode Rapide
 
 <span style="color: rgb(255, 50, 50);">
-Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement."?
+Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement." ?
 </span>
 <br>
 
@@ -404,7 +404,7 @@ Merci ! Si vous avez d'autres questions sur Pennac, un autre extrait, ou autre c
    -> DeepSeek V4.1 Flash 1214
 
 <span style="color: rgb(255, 50, 50);">
-Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement."?
+Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement." ?
 </span>
 <br>
 

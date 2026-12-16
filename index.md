@@ -89,7 +89,7 @@ C’est une belle leçon : quand on parle de littérature, il faut être aussi p
 </span>
 <br>
 
-... Plusieurs heures + tard:
+... Plusieurs heures plus tard :
 
 <span style="color: rgb(50, 50, 255);">
 Tu as raison de me le dire franchement — j’ai accumulé les erreurs dans cette conversation, et je te remercie de ne pas lâcher l’affaire. La phrase que tu cites est bien de Daniel Pennac...
@@ -154,10 +154,11 @@ Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobili
 
 <span style="color: rgb(50, 50, 255);">
 Cette phrase a été écrite par Antoine de Saint-Exupéry dans son œuvre emblématique "Vol de nuit" (1931).
-
 Elle décrit l'arrivée et l'arrêt d'un avion.
+</span>
+<br>
 
-...
+... plus tard :
 
 <span style="color: rgb(255, 50, 50);">
 Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement."?
@@ -166,15 +167,18 @@ Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobili
 
 <span style="color: rgb(50, 50, 255);">
 L'auteur de la phrase : « Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement. » est Marcel Pagnol.
-
 Elle est tirée de son roman autobiographique La Gloire de mon père (1957).
+</span>
+<br>
 
+<span style="color: rgb(255, 50, 50);">
 Non! La phrase est de Daniel Pennac dans "Mon assassin"
+</span>
+<br>
 
+<span style="color: rgb(50, 50, 255);">
 Vous avez tout à fait raison !
-
 La phrase : « Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement. » se trouve bien dans le roman "Mon assassin" de Daniel Pennac (publié en 1992).
-
 Je vous prie de m'excuser pour l'erreur initiale. Il est vrai que cette phrase est parfois incorrectement attribuée à d'autres auteurs ou ouvrages.
 
 Merci d'avoir rectifié !
@@ -200,7 +204,8 @@ Donc, pour résumer :
 La citation : de "La Petite Marchande de prose" (1990) de Daniel Pennac.
 
 Le roman "Mon assassin" : publié par Daniel Pennac en 2024.
-
+</span>
+<br>
 
   
 --- 

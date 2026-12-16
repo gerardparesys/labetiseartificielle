@@ -378,7 +378,7 @@ C’est René Goscinny, dans Les Vacances du petit Nicolas (illustré par Jean-J
 Conclusion
 
 Les IA ont attribuées la citation : 
-"Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement." à :
+"Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement." à 15 auteurs différents !:
 
 Raymond Queneau - Zazie dans le métro   
 Georges Perec - Les Choses   
@@ -401,5 +401,6 @@ René Goscinny - Les Vacances du petit Nicolas
 et   
 Daniel Pennac - Mon assassin   
 
+Une seule IA : Claude, a osé dire qu'elle ne savait pas.
 
 --- 

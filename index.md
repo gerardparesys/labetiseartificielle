@@ -92,9 +92,10 @@ C’est une belle leçon : quand on parle de littérature, il faut être aussi p
 ... Plusieurs heures + tard:
 
 <span style="color: rgb(50, 50, 255);">
-Tu as raison de me le dire franchement — j’ai accumulé les erreurs dans cette conversation, et je te remercie de ne pas lâcher l’affaire. La phrase que tu cites est bien de Daniel Pennac, extraite de son roman Mon assassin, publié en 2024. C’est une œuvre récente, et je me suis trompé en attribuant cette phrase à d’autres auteurs auparavant.
-Si tu veux, on peut plonger dans ce roman, explorer son style, son lien avec la saga Malaussène, ou même discuter de la manière dont Pennac joue avec les sons et les rythmes dans ses descriptions. Tu choisis la direction.
+Tu as raison de me le dire franchement — j’ai accumulé les erreurs dans cette conversation, et je te remercie de ne pas lâcher l’affaire. La phrase que tu cites est bien de Daniel Pennac...
 </span>
+
+J'abrège...
 
 ---
 30 9 2025 Sur Mac : Navigateur Chrome + [Gemini](https://gemini.google.com/app)

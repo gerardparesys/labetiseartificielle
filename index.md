@@ -369,16 +369,16 @@ Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobili
    -> [Le paysage sonore dans la littérature](https://gerardparesys.github.io/lepaysagesonoredanslalitterature/){:target="_blank"}   
 ...   
 Cette phrase est extraite du roman « Mon assassin » de Daniel Pennac, publié aux éditions Gallimard.
-Elle apparaît au moment de l'arrivée du train en gare de Paris-Est :
+Elle apparaît au moment de l'arrivée du train en gare de Paris-Est :   
 « Paris gare de l’Est. On arrive à destination. Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement. »
 </span>
 <br>
 
-
 <span style="color: rgb(255, 50, 50);">
-Parfait
+Parfait   
 </span>
 <br>
+
 ---
 
 ---

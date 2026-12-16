@@ -258,7 +258,7 @@ Merci encore pour la correction ! Je suis là pour apprendre et améliorer mes c
 <br>
 
 --- 
-2 octobre 2025 Sur Mac : Navigateur Chrome +  + [Mistral AI](https://chat.mistral.ai/chat){:target="_blank"}
+2 octobre 2025 Sur Mac : Navigateur Chrome + [Mistral AI](https://chat.mistral.ai/chat){:target="_blank"}
 
 <span style="color: rgb(255, 50, 50);">
 Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement."?
@@ -295,6 +295,34 @@ est bien de Daniel Pennac, mais elle figure dans "Mon assassin" (2023), son dern
 Merci pour votre patience et votre précision ! Si vous souhaitez discuter de ce livre ou d’autres œuvres de Pennac, je suis là.
 </span>
 <br>
+
+---
+1 juin 2026 Sur Mac : Navigateur Chrome + [Claude](https://claude.ai/){:target="_blank"}
+
+<span style="color: rgb(255, 50, 50);">
+Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement."?
+</span>
+<br>
+
+<span style="color: rgb(50, 50, 255);">
+La recherche n'a pas donné de résultat concluant. Cette citation ne me dit rien avec certitude non plus. Pourriez-vous me donner un peu plus de contexte — s'agit-il d'un roman, d'un poème, d'une chanson ? Cela m'aiderait à identifier l'auteur avec précision plutôt que de risquer de vous donner une fausse attribution.
+</span>
+<br>
+
+<span style="color: rgb(255, 50, 50);">
+Il me semble que c'est extrait d'un roman de Pennac.
+</span>
+<br>
+
+<span style="color: rgb(50, 50, 255);">
+Je n'ai pas trouvé de résultat précis confirmant cette citation dans un roman de Pennac. La phrase avec son style très oral et rythmé — les répétitions de « ça », l'accumulation de verbes sonores — évoque bien l'écriture de Pennac, notamment la saga Malaussène (set dans le quartier de Belleville), mais je ne peux pas identifier avec certitude le roman exact ni confirmer l'attribution sans risquer de vous induire en erreur.
+Pourriez-vous me préciser dans quel contexte vous avez rencontré cette phrase ? S'il s'agit d'une scène de train ou de métro, cela pourrait aider à cibler le bon roman.
+</span>
+<br>
+
+---
+
+---
 
 ---
 

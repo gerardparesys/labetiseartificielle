@@ -227,12 +227,11 @@ Je vous remercie pour la correction. En effet, cette phrase est tirée de « Mon
 Conclusion
 
 Les IA ont attribuées la citation : 
-"Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement."
+"Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement." à :
 
-à :
-Raymond Queneau        Zazie dans le métro
-Georges Perec              Les Choses
-Jacques Roubaud          La Belle Hortense
+Raymond Queneau        Zazie dans le métro   
+Georges Perec              Les Choses   
+Jacques Roubaud          La Belle Hortense   
 Jean-Claude Mourlevat  L'enfant Océan
 Daniel Pennac              Comme un roman
 Saint-Exupéry              Vol de nuit

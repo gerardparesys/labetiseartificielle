@@ -138,16 +138,11 @@ Vous avez raison d'indiquer l'année 2024, mais ce livre est tout nouveau.
 Le roman de Daniel Pennac intitulé "Mon assassin" est effectivement paru très récemment, en octobre 2024.
 Cependant, il existe une confusion possible car la phrase :
 "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement."
-provient du roman "Comme un roman", publié par Daniel Pennac en 1992, qui est un essai sur la lecture et qui contient de nombreuses réflexions et anecdotes.
-C'est cette œuvre de 1992 qui est généralement créditée pour la citation.
-Récapitulatif (pour l'auteur Daniel Pennac) :
-Citation exacte : "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement."
-Source la plus probable : Le roman/essai "Comme un roman" (1992).
-Source de la confusion (avec le titre "Mon assassin") : Un tout nouveau roman de Pennac, "Mon assassin", est paru en 2024.
-La phrase est bien de Daniel Pennac.
-Pour la référence exacte et la plus ancienne de la phrase, il est plus sûr de se référer à "Comme un roman" (1992).
+provient du roman "Comme un roman", publié par Daniel Pennac en 1992, 
 </span>
-<br>
+
+J'abrège, c'est faux...
+
 
 ---
   

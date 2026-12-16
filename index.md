@@ -315,8 +315,7 @@ Il me semble que c'est extrait d'un roman de Pennac.
 <br>
 
 <span style="color: rgb(50, 50, 255);">
-Je n'ai pas trouvé de résultat précis confirmant cette citation dans un roman de Pennac. La phrase avec son style très oral et rythmé — les répétitions de « ça », l'accumulation de verbes sonores — évoque bien l'écriture de Pennac, notamment la saga Malaussène (set dans le quartier de Belleville), mais je ne peux pas identifier avec certitude le roman exact ni confirmer l'attribution sans risquer de vous induire en erreur.
-Pourriez-vous me préciser dans quel contexte vous avez rencontré cette phrase ? S'il s'agit d'une scène de train ou de métro, cela pourrait aider à cibler le bon roman.
+Je n'ai pas trouvé de résultat précis confirmant cette citation dans un roman de Pennac. La phrase avec son style très oral et rythmé — les répétitions de « ça », l'accumulation de verbes sonores — évoque bien l'écriture de Pennac, notamment la saga Malaussène (set dans le quartier de Belleville), mais je ne peux pas identifier avec certitude le roman exact...
 </span>
 <br>
 

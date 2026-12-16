@@ -198,7 +198,7 @@ En fait, il y a deux dates importantes pour le titre "Mon assassin" de Daniel Pe
 J'abrège,...
 
 ---
-2 octobre 2025 Sur Mac : Navigateur Chrome + [ChatGPT Free](https://chatgptfree.ai/){:target="_blank"}
+2 octobre 2025 Sur Mac : Navigateur Chrome + [ChatGPT](https://chatgpt.com/){:target="_blank"}
 
 <span style="color: rgb(255, 50, 50);">
 Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement."?
@@ -219,5 +219,34 @@ Non! La phrase est de Daniel Pennac dans "Mon assassin"
 Je vous remercie pour la correction. En effet, cette phrase est tirée de « Mon assassin » de Daniel Pennac.
 </span>
 <br>
+
+--- 
+--- 
+--- 
+Conclusion
+
+Les IA ont attribuées la citation : 
+"Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement."
+
+à :
+Raymond Queneau        Zazie dans le métro
+Georges Perec              Les Choses
+Jacques Roubaud          La Belle Hortense
+Jean-Claude Mourlevat  L'enfant Océan
+Daniel Pennac              Comme un roman
+Saint-Exupéry              Vol de nuit
+Marcel Pagnol              La Gloire de mon père
+Daniel Pennac              La Petite Marchande de prose
+Georges Simenon          ?  
+Boris Vian                   L’Écume des jours
+J.M.G. Le Clézio            ?
+Georges Perec              La Vie mode d’emploi
+Daniel Pennac              Mon frère
+Yvan Pommaux            John Chatterton détective
+Céline                         Voyage au bout de la nuit
+Émile Zola                   La Bête humaine
+Raymond M. Schafer     Le Paysage sonore : Le monde comme musique
+et
+Daniel Pennac            Mon assassin
 
 --- 

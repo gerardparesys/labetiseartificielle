@@ -192,10 +192,11 @@ Merci d'avoir rectifié !
 <span style="color: rgb(50, 50, 255);">
 C'est exact pour la publication de l'édition actuelle !
 En fait, il y a deux dates importantes pour le titre "Mon assassin" de Daniel Pennac :
+La phrase que nous évoquions précédemment, « Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement », est une citation qui fait partie du roman "La Petite Marchande de prose" de Daniel Pennac, qui date de 1990 (et non de 1992 comme mentionné par erreur auparavant). Elle décrit l'arrêt d'un tramway ou d'un bus.
 </span>
 <br>
 
-J'abrège,...
+C'est faux, j'abrège,...
 
 ---
 2 octobre 2025 Sur Mac : Navigateur Chrome + [ChatGPT](https://chatgpt.com/){:target="_blank"}

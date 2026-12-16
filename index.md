@@ -280,7 +280,8 @@ Daniel Pennac - Mon frère
 Yvan Pommaux - John Chatterton détective   
 Céline - Voyage au bout de la nuit   
 Émile Zola - La Bête humaine   
-Raymond M. Schafer - Le Paysage sonore : Le monde comme musique   
+R. M. Schafer - Le Paysage sonore : Le monde comme musique   
+René Goscinny - Les Vacances du petit Nicolas   
 et   
 Daniel Pennac - Mon assassin   
 

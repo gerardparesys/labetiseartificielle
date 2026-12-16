@@ -14,7 +14,7 @@ in_menu: true
 ---
 
 [Gemini](https://gemini.google.com/){:target="_blank"} (16 décembre 2026) :   
-"Gemini est une IA et peut se tromper, y compris sur des personnes."
+"Gemini est une IA et peut se tromper, y compris sur des personnes."   
 "Gemini n'est pas un être humain. Vérifiez ses réponses, car il fait parfois des erreurs, y compris sur des personnes."
 
 --- 

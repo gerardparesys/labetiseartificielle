@@ -258,6 +258,24 @@ Merci encore pour la correction ! Je suis là pour apprendre et améliorer mes c
 <br>
 
 --- 
+
+---
+
+---
+16 décembre 2026 Sur Mac : Navigateur Chrome + (https://deepinfra.com/chat){:target="_blank"}
+   -> DeepSeek V4.1 Flash 1214
+
+<span style="color: rgb(255, 50, 50);">
+Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement."?
+</span>
+<br>
+
+<span style="color: rgb(50, 50, 255);">
+... We can say "C’est René Goscinny, dans Les Vacances du petit Nicolas (illustré par Sempé)." If title wrong, maybe just author. But include likely. Need final in French.
+C’est René Goscinny, dans Les Vacances du petit Nicolas (illustré par Jean-Jacques Sempé).
+</span>
+<br>
+
 --- 
 Conclusion
 

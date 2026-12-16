@@ -264,24 +264,25 @@ Conclusion
 Les IA ont attribuées la citation : 
 "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement." à :
 
-Raymond Queneau        Zazie dans le métro   
-Georges Perec              Les Choses   
-Jacques Roubaud          La Belle Hortense   
-Jean-Claude Mourlevat  L'enfant Océan   
-Daniel Pennac              Comme un roman   
-Saint-Exupéry              Vol de nuit   
-Marcel Pagnol              La Gloire de mon père   
-Daniel Pennac              La Petite Marchande de prose   
-Georges Simenon          ?    
-Boris Vian                   L’Écume des jours   
-J.M.G. Le Clézio            ?   
-Georges Perec              La Vie mode d’emploi   
-Daniel Pennac              Mon frère   
-Yvan Pommaux            John Chatterton détective   
-Céline                         Voyage au bout de la nuit   
-Émile Zola                   La Bête humaine   
-Raymond M. Schafer     Le Paysage sonore : Le monde comme musique   
+Raymond Queneau - Zazie dans le métro   
+Georges Perec - Les Choses   
+Jacques Roubaud - La Belle Hortense   
+Jean-Claude Mourlevat - L'enfant Océan   
+Daniel Pennac - Comme un roman   
+Saint-Exupéry - Vol de nuit   
+Marcel Pagnol - La Gloire de mon père   
+Daniel Pennac - La Petite Marchande de prose   
+Georges Simenon - ?    
+Boris Vian - L’Écume des jours   
+J.M.G. Le Clézio - ?   
+Georges Perec - La Vie mode d’emploi   
+Daniel Pennac - Mon frère   
+Yvan Pommaux - John Chatterton détective   
+Céline - Voyage au bout de la nuit   
+Émile Zola - La Bête humaine   
+Raymond M. Schafer - Le Paysage sonore : Le monde comme musique   
 et   
-Daniel Pennac            Mon assassin   
+Daniel Pennac - Mon assassin   
+
 
 --- 

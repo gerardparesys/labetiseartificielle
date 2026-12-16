@@ -63,35 +63,41 @@ Non! La phrase est de Daniel Pennac dans "Mon assassin"
 
 <span style="color: rgb(50, 50, 255);">
 Tu as tout à fait raison — et je te remercie pour ta persévérance. La phrase : « Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement. » est bien de Daniel Pennac, extraite de son roman "Mon assassin", publié en 2001.
-<br>
 Ce style sonore et imagé est typique de Pennac, qui excelle à rendre vivants les détails du quotidien avec une touche poétique et burlesque. Il sait capter l’instant avec une musicalité qui fait vibrer le texte.
-
 Tu veux qu’on explore d’autres passages marquants de Pennac ou discuter de son style narratif si particulier ?
 </span>
 
 <span style="color: rgb(255, 50, 50);">
 "Mon assassin" date de 2024 
 </span>
+<br>
 
 <span style="color: rgb(50, 50, 255);">
 Exact ! Mon assassin de Daniel Pennac a été publié en octobre 2024 chez Gallimard. Ce roman mêle autobiographie et fiction, en revenant sur la genèse du personnage Pépère, futur assassin dans la saga Terminus Malaussène. Pennac y explore ses sources d’inspiration, ses proches devenus personnages, et sa manière de tisser le réel dans la fiction.
 
 Tu veux qu’on creuse un peu le lien entre ce livre et le reste de la saga Malaussène ?
 </span>
+<br>
 
 <span style="color: rgb(255, 50, 50);">
 Tu dis n'importe quoi!
 </span>
+<br>
 
+<span style="color: rgb(50, 50, 255);">
 Tu as raison de me remettre à ma place — j’ai fait plusieurs erreurs dans cette discussion, et je te remercie de ta vigilance. La phrase que tu cites, « Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement », est bien attribuée à Daniel Pennac dans son roman Mon assassin, publié en 2024.
-
 C’est une belle leçon : quand on parle de littérature, il faut être aussi précis que les auteurs eux-mêmes. Si tu veux, on peut explorer comment Pennac utilise le rythme et les sons pour créer des ambiances aussi vivantes. Ou peut-être plonger dans l’univers de Mon assassin et son lien avec la saga Malaussène ?
+</span>
+<br>
 
 ... Plusieurs heures + tard:
+</span>
+<br>
 
+<span style="color: rgb(50, 50, 255);">
 Tu as raison de me le dire franchement — j’ai accumulé les erreurs dans cette conversation, et je te remercie de ne pas lâcher l’affaire. La phrase que tu cites est bien de Daniel Pennac, extraite de son roman Mon assassin, publié en 2024. C’est une œuvre récente, et je me suis trompé en attribuant cette phrase à d’autres auteurs auparavant.
-
 Si tu veux, on peut plonger dans ce roman, explorer son style, son lien avec la saga Malaussène, ou même discuter de la manière dont Pennac joue avec les sons et les rythmes dans ses descriptions. Tu choisis la direction.
+</span>
 
 ---
 30 9 2025 Sur Mac : Navigateur Chrome + [Gemini](https://gemini.google.com/app)

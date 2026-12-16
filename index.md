@@ -262,7 +262,7 @@ Merci encore pour la correction ! Je suis là pour apprendre et améliorer mes c
 ---
 
 ---
-16 décembre 2026 Sur Mac : Navigateur Chrome + (https://deepinfra.com/chat){:target="_blank"}
+16 décembre 2026 Sur Mac : Navigateur Chrome + [deepinfra](https://deepinfra.com/chat){:target="_blank"}   
    -> DeepSeek V4.1 Flash 1214
 
 <span style="color: rgb(255, 50, 50);">

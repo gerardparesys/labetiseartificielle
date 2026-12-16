@@ -363,8 +363,7 @@ Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobili
 <br>
 
 <span style="color: rgb(50, 50, 255);">
-... Trouvé 9 pages web   
-... Parcourir 3 pages   
+... Trouvé 9 pages web   ... Parcourir 3 pages   
    -> [Theme Le paysage sonore dans la littérature](http://gerard.paresys.free.fr/Theme/Theme15.html){:target="_blank"}   
    -> [Mon assassin | Daniel Pennac | download on Z-Library](https://ur.z-library.sk/book/DOgArDz7jX/mon-assassin.html?dsource=recommend){:target="_blank"}   
    -> [Le paysage sonore dans la littérature](https://gerardparesys.github.io/lepaysagesonoredanslalitterature/){:target="_blank"}   
@@ -380,8 +379,6 @@ Elle apparaît au moment de l'arrivée du train en gare de Paris-Est :
 Parfait
 </span>
 <br>
-
-...
 ---
 
 ---

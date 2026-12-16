@@ -8,7 +8,7 @@ Google (16 décembre 2026) :
 
 ---
 
-Copilot (16 décembre 2026) :
+Copilot (16 décembre 2026) :   
 "Copilot est une IA et peut commettre des erreurs."
 
 ---

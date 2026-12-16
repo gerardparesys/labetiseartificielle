@@ -26,6 +26,8 @@ in_menu: true
 [Mistral AI](https://chat.mistral.ai/){:target="_blank"} (16 décembre 2026) :   
 "Vibe peut faire des erreurs. Vérifiez les réponses."
    
----
+--- 
+[Claude](https://claude.ai/){:target="_blank"} (16 décembre 2026) :   
+"Claude est une IA et peut faire des erreurs. Veuillez vérifier les sources citées."   
 
 --- 

@@ -377,7 +377,6 @@ Elle apparaît au moment de l'arrivée du train en gare de Paris-Est :
 <span style="color: rgb(255, 50, 50);">
 Parfait   
 </span>
-<br>
 
 ---
 8 novembre 2026 Sur Mac : Navigateur Chrome + [deepinfra](https://deepinfra.com/chat){:target="_blank"}   
@@ -427,8 +426,6 @@ Mon assassin ?
 Oui — ça colle. « Mon assassin » est le titre sous lequel est publié Malaussène, tome 4 (2023), chez Gallimard...
 </span>
 <br>  
-</span>
-<br>
 
 ---
 

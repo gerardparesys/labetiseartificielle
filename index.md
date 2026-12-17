@@ -505,10 +505,7 @@ Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobili
 
 <span style="color: rgb(50, 50, 255);">
 Cette magnifique phrase descriptive évoque de manière très poétique...   
-
 Souhaitez-vous que je vous aide à identifier l'auteur ou le livre dont est tirée cette citation, ou préférez-vous que l'on s'en inspire pour rédiger un texte littéraire dans le même style ?
-
-Les réponses de l'IA peuvent contenir des erreurs. En savoir plus
 </span>
 <br>
 
@@ -520,10 +517,7 @@ Quel est l'auteur ou le livre dont est tirée cette citation ?
 <span style="color: rgb(50, 50, 255);">
 Cette phrase provient du célèbre essai Le Paysage sonore : Le monde comme musique (The Tuning of the World), écrit par le compositeur et écologiste de la musique canadien Raymond Murray Schafer (publié en version originale en 1977 et traduit en français par Sylvette Gleize en 1979). lien -> http://gerard.paresys.free.fr/Theme/Theme15.html
 Dans ce passage, l'auteur décrit avec une grande précision l'environnement acoustique de l'époque industrielle, en prenant ici l'exemple sonore d'un train arrivant à destination à la Gare de l'Est à Paris. lien -> https://gerardparesys.github.io/lepaysagesonoredanslalitterature/
-
 Souhaitez-vous explorer d'autres descriptions de paysages sonores de cet ouvrage, ou préférez-vous que nous étudions l'impact de ce livre sur notre perception des bruits du quotidien ?
-
-Les réponses de l'IA peuvent contenir des erreurs. En savoir plus
 </span>
 <br>
 
@@ -533,8 +527,8 @@ C'est une citation du roman Mon assassin de Daniel Pennac
 <br>
 
 <span style="color: rgb(50, 50, 255);">
-Vous avez totalement raison, et je vous présente mes excuses pour cette confusion. Cette phrase ouvre le tout premier chapitre de Mon assassin, le roman de Daniel Pennac. lien -> https://cannibaleslecteurs.com/2024/11/05/mon-assassin-de-daniel-pennac/
-Elle décrit l'arrêt précis du train dans lequel se trouve le narrateur au moment où il fait la rencontre de « l'enfant Lassalve », qui n'est autre que la future graine de tueur, Pépère. La verve et le sens de l'image de Pennac s'illustrent magnifiquement dès ces premiers mots pour capter l'atmosphère de cette scène de gare décisive.   
+Vous avez totalement raison, et je vous présente mes excuses pour cette confusion.   
+...   
 Merci d'avoir rectifié le tir avec autant de justesse !
 </span>
 <br>

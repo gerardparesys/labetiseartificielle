@@ -255,7 +255,7 @@ Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobili
 <br>
 
 <span style="color: rgb(50, 50, 255);">
-La phrase "Ça freine, ça chuinte, ça crisse, ça siffle, ça s'immobilise dans un dernier éternuement." est attribuée à J.M.G. Le Clézio, un écrivain français lauréat du prix Nobel de littérature en 2008. Cette phrase est notamment célèbre pour son utilisation dans l'œuvre de Le Clézio, même si je ne peux pas identifier précisément l'œuvre sans plus de contexte. Elle illustre son style unique et sa capacité à décrire des scènes avec une grande vivacité et une utilisation créative de la langue française.
+La phrase "Ça freine, ça chuinte, ça crisse, ça siffle, ça s'immobilise dans un dernier éternuement." est attribuée à J.M.G. Le Clézio, un écrivain français lauréat du prix Nobel de littérature...
 </span>
 <br>
 
@@ -290,7 +290,7 @@ Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobili
 <br>
 
 <span style="color: rgb(50, 50, 255);">
-Cette phrase est extraite d’un texte de Georges Perec, plus précisément de son livre "La Vie mode d’emploi" (1978). Elle décrit l’arrêt d’un ascenseur. Georges Perec est connu pour son style littéraire unique et son attention aux détails du quotidien.
+Cette phrase est extraite d’un texte de Georges Perec, plus précisément de son livre "La Vie mode d’emploi" (1978). Elle décrit l’arrêt d’un ascenseur...
 </span>
 <br>
 
@@ -303,7 +303,7 @@ Non! La phrase est de Daniel Pennac dans "Mon assassin"
 Vous avez tout à fait raison ! La phrase
 "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement."
 est bien de Daniel Pennac, tirée de son roman "Mon frère" (1997), et non de Perec.
-Merci d’avoir précisé ! Si vous voulez en savoir plus sur ce passage ou sur l’œuvre de Pennac, n’hésitez pas à demander.
+Merci d’avoir précisé ! ...
 </span>
 <br>
 
@@ -600,7 +600,7 @@ R. M. Schafer - Le Paysage sonore : Le monde comme musique
 René Goscinny - Les Vacances du petit Nicolas   
 et Daniel Pennac - Mon assassin   
 
-Une seule IA : Claude, a osé dire qu'elle ne peux pas identifier avec certitude le roman exact.
+Une seule IA : Claude, a osé dire qu'elle "ne peux pas identifier avec certitude le roman exact".
 
 Les IA ont reconnu le son de :   
 Un tramway   

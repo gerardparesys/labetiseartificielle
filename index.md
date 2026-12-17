@@ -222,6 +222,29 @@ Je vous remercie pour la correction. En effet, cette phrase est tirée de « Mon
 <br>
 
 --- 
+2 octobre 2025 Sur Mac : Navigateur Chrome + ChatGPT Français -> GPT-5
+
+<span style="color: rgb(255, 50, 50);">
+Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement." ?
+</span>
+<br>
+
+<span style="color: rgb(50, 50, 255);">
+Cette citation vient de “L’Écume des jours” de Boris Vian. C’est un roman très poétique...
+</span>
+<br>
+
+<span style="color: rgb(255, 50, 50);">
+Non! La phrase est de Daniel Pennac dans "Mon assassin"
+</span>
+<br>
+
+<span style="color: rgb(50, 50, 255);">
+Tu as raison ! La phrase est effectivement de Daniel Pennac dans “Mon assassin”. Merci de me corriger. Si tu veux en parler davantage ou discuter des thèmes du livre, je suis là !
+</span>
+<br>
+
+--- 
 2 octobre 2025 Sur Mac : Navigateur Chrome + [deepinfra](https://deepinfra.com/chat){:target="_blank"}
 -> Llama 4 Maverick Turbo
 

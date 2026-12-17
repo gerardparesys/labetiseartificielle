@@ -30,4 +30,9 @@ in_menu: true
 [Claude](https://claude.ai/){:target="_blank"} (16 décembre 2026) :   
 "Claude est une IA et peut faire des erreurs. Veuillez vérifier les sources citées."   
 
+------ 
+ 
+[Deepseek](https://chat.deepseek.com/){:target="_blank"} (17 décembre 2026) :   
+"Généré par IA, à titre indicatif uniquement"   
+
 --- 

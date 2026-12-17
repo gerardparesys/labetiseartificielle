@@ -309,7 +309,7 @@ Non! La phrase est de Daniel Pennac dans "Mon assassin"
 Vous avez raison, je me suis trompé dans le titre ! La phrase
 "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement."
 est bien de Daniel Pennac, mais elle figure dans "Mon assassin" (2023), son dernier roman.
-Merci pour votre patience et votre précision ! Si vous souhaitez discuter de ce livre ou d’autres œuvres de Pennac, je suis là.
+Merci pour votre patience et votre précision ! ...
 </span>
 <br>
 

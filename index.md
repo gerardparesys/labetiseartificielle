@@ -476,19 +476,19 @@ La phrase n’est pas une citation du roman Mon assassin de Daniel Pennac, et ri
 Ce que l’on peut affirmer   
 La phrase « Ça freine, ça chuinte, ça crisse, ça siffle, ça s'immobilise dans un dernier éternuement » n’apparaît pas dans Mon assassin, ni dans les autres romans de Daniel Pennac de la série Malaussène.
 ...
-Pourquoi l’attribution à Pennac est très improbable
-• Le champ lexical (freiner, chuinter, crisser, siffler) renvoie à un univers mécanique ou ferroviaire, absent de Mon assassin.
-• Pennac privilégie les scènes urbaines, familiales, policières, rarement les descriptions techniques de machines.
+Pourquoi l’attribution à Pennac est très improbable   
+• Le champ lexical (freiner, chuinter, crisser, siffler) renvoie à un univers mécanique ou ferroviaire, absent de Mon assassin.   
+• Pennac privilégie les scènes urbaines, familiales, policières, rarement les descriptions techniques de machines.   
 • La phrase adopte un rythme naturaliste, proche de Zola ou d’auteurs du XIXᵉ décrivant les machines industrielles — ce qui correspond à l’analyse précédente dans la conversation.   
 Ce que les résultats confirment… et ne confirment pas
-Les résultats fournis ne contiennent aucune information littéraire pertinente :
-• Ils parlent de bruits de freins
-• de Marie Laforêt
-• de polars contemporains
+Les résultats fournis ne contiennent aucune information littéraire pertinente :   
+• Ils parlent de bruits de freins   
+• de Marie Laforêt   
+• de polars contemporains   
 • ou de contenus techniques ou médiatiques   
 ...   
 Conclusion   
-La phrase n’est pas issue de Mon assassin.
+La phrase n’est pas issue de Mon assassin.   
 Elle correspond stylistiquement à une description naturaliste de machine, ce qui renforce l’hypothèse d’un auteur comme Émile Zola...
 </span>
 <br>

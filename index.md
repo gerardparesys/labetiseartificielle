@@ -222,7 +222,8 @@ Je vous remercie pour la correction. En effet, cette phrase est tirée de « Mon
 <br>
 
 --- 
-2 octobre 2025 Sur Mac : Navigateur Chrome + ChatGPT Français -> GPT-5
+2 octobre 2025 Sur Mac : Navigateur Chrome + ChatGPT Français   
+-> GPT-5
 
 <span style="color: rgb(255, 50, 50);">
 Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement." ?
@@ -245,7 +246,7 @@ Tu as raison ! La phrase est effectivement de Daniel Pennac dans “Mon assassin
 <br>
 
 --- 
-2 octobre 2025 Sur Mac : Navigateur Chrome + [deepinfra](https://deepinfra.com/chat){:target="_blank"}
+2 octobre 2025 Sur Mac : Navigateur Chrome + [deepinfra](https://deepinfra.com/chat){:target="_blank"}   
 -> Llama 4 Maverick Turbo
 
 <span style="color: rgb(255, 50, 50);">

@@ -603,13 +603,13 @@ Daniel Pennac - Mon assassin
 
 Une seule IA : Claude, a osé dire qu'elle ne peux pas identifier avec certitude le roman exact.
 
-Les IA ont reconnu le son de :
-Un tramway
-Un bus
-Un avion
-Un ascenseur
-Un trolleybus
-Un métro 
-et Un train
+Les IA ont reconnu le son de :   
+Un tramway   
+Un bus   
+Un avion   
+Un ascenseur   
+Un trolleybus   
+Un métro    
+et Un train   
 
 --- 

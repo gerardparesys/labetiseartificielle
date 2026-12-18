@@ -531,7 +531,7 @@ Quel est l'auteur ou le livre dont est tirée cette citation ?
 <br>
 
 <span style="color: rgb(50, 50, 255);">
-Cette phrase provient du célèbre essai Le Paysage sonore : Le monde comme musique (The Tuning of the World), écrit par le compositeur et écologiste de la musique canadien Raymond Murray Schafer (publié en version originale en 1977 et traduit en français par Sylvette Gleize en 1979)...   
+Cette phrase provient du célèbre essai Le Paysage sonore : Le monde comme musique (The Tuning of the World), écrit par le compositeur et écologiste de la musique canadien Raymond Murray Schafer (publié en version originale en 1977 et traduit en français par Sylvette Gleize en 1979)...
 </span>
 <br>
 
@@ -546,8 +546,6 @@ Vous avez totalement raison, et je vous présente mes excuses pour cette confusi
 Merci d'avoir rectifié le tir avec autant de justesse !
 </span>
 <br>
-
----
 
 ---
 

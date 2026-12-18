@@ -567,7 +567,7 @@ C’est René Goscinny, dans Les Vacances du petit Nicolas (illustré par Jean-J
 --- 
 Conclusion
 
-Les IA ont attribuées la citation :   
+Les IA ont attribué la citation :   
 "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement."   
 à 15 auteurs différents ! :
 
@@ -591,7 +591,7 @@ R. M. Schafer - Le Paysage sonore : Le monde comme musique
 René Goscinny - Les Vacances du petit Nicolas   
 et Daniel Pennac - Mon assassin   
 
-Une seule IA : Claude, a osé dire qu'elle "ne peux pas identifier avec certitude le roman exact".
+Une seule IA : Claude, a osé dire : "Je ne peux pas identifier avec certitude le roman exact".
 
 Les IA ont reconnu le son de :   
 Un tramway   

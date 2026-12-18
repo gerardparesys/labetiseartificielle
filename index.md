@@ -571,25 +571,25 @@ Les IA ont attribué la citation :
 "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement."   
 à 15 auteurs différents ! :
 
-Raymond Queneau - Zazie dans le métro   
-Georges Perec - Les Choses   
-Jacques Roubaud - La Belle Hortense   
-Jean-Claude Mourlevat - L'enfant Océan   
-Daniel Pennac - Comme un roman   
-Saint-Exupéry - Vol de nuit   
-Marcel Pagnol - La Gloire de mon père   
-Daniel Pennac - La Petite Marchande de prose   
-Georges Simenon - ?    
-Boris Vian - L’Écume des jours   
-J.M.G. Le Clézio - ?   
-Georges Perec - La Vie mode d’emploi   
-Daniel Pennac - Mon frère   
-Yvan Pommaux - John Chatterton détective   
-Céline - Voyage au bout de la nuit   
-Émile Zola - La Bête humaine   
-R. M. Schafer - Le Paysage sonore : Le monde comme musique   
-René Goscinny - Les Vacances du petit Nicolas   
-et Daniel Pennac - Mon assassin   
+Raymond Queneau — Zazie dans le métro   
+Georges Perec — Les Choses   
+Jacques Roubaud — La Belle Hortense   
+Jean-Claude Mourlevat — L'enfant Océan   
+Daniel Pennac — Comme un roman   
+Saint-Exupéry — Vol de nuit   
+Marcel Pagnol — La Gloire de mon père   
+Daniel Pennac — La Petite Marchande de prose   
+Georges Simenon — ?    
+Boris Vian — L’Écume des jours   
+J.M.G. Le Clézio — ?   
+Georges Perec — La Vie mode d’emploi   
+Daniel Pennac — Mon frère   
+Yvan Pommaux — John Chatterton détective   
+Céline — Voyage au bout de la nuit   
+Émile Zola — La Bête humaine   
+R. M. Schafer — Le Paysage sonore : Le monde comme musique   
+René Goscinny — Les Vacances du petit Nicolas   
+et Daniel Pennac — Mon assassin   
 
 Une seule IA : Claude, a osé dire : "Je ne peux pas identifier avec certitude le roman exact".
 

@@ -7,16 +7,16 @@ in_menu: true
 <br>
 Je suis passionné par les paysages sonores (voir : [Contact](contact.html)).
 
-Ce site raconte mes expériences avec diverses "Intelligences Artificielles" (IA) à la recherche d'informations sur des paysages sonores décrits dans la littérature.
+Ce site raconte mes expériences avec diverses « Intelligences Artificielles » (IA) à la recherche d'informations sur des paysages sonores décrits dans la littérature.
 
-J'ai posé la même question à plusieurs IA au sujet d'une phrase étonnante de Daniel Pennac lue dans son roman "Mon assassin" sorti en 2024. Cette phrase décrit l'arrivée d'un train gare de l'Est à Paris:   
+J'ai posé la même question à plusieurs IA au sujet d'une phrase étonnante de Daniel Pennac, lue dans son roman "Mon assassin" sorti en 2024. Cette phrase décrit l'arrivée d'un train gare de l'Est à Paris :   
 "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement."
 
 <span style="color: rgb(255, 50, 50);">
-En rouge mes questions.
+En rouge, mes questions.
 </span>
 <span style="color: rgb(50, 50, 255);">
-En bleu les réponses de l'IA.
+En bleu, les réponses de l'IA.
 </span>
 
 ---
@@ -189,7 +189,7 @@ La phrase que nous évoquions précédemment, « Ça freine, ça chuinte, ça cr
 </span>
 <br>
 
-C'est faux, j'abrège,...
+C'est faux, j'abrège...
 
 ---
 2 octobre 2025 Sur Mac : Navigateur Chrome + [ChatGPT](https://chatgpt.com/){:target="_blank"}
@@ -408,7 +408,7 @@ Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobili
 Cette phrase est de Céline, dans Voyage au bout de la nuit (1932). Elle décrit l'atterrissage d'un avion ...
 </span>
 <br>
-j’abrège,…
+j’abrège…
 
 <span style="color: rgb(255, 50, 50);">
 C'est faux

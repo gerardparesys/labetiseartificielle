@@ -1,9 +1,9 @@
 ---
-title: "La bétise artificielle"
+title: "La bêtise artificielle"
 order: 1
 in_menu: true
 ---
-<h1 style="font-size: 1.3rem;">La bétise artificielle</h1>
+<h1 style="font-size: 1.3rem;">La bêtise artificielle</h1>
 <br>
 Je suis passionné par les paysages sonores (voir : [Contact](contact.html)).
 

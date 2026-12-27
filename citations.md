@@ -9,7 +9,8 @@ in_menu: true
 ---
 
 [Copilot](https://copilot.cloud.microsoft/){:target="_blank"} (16 décembre 2026) :   
-"Copilot est une IA et peut commettre des erreurs."
+"Copilot est une IA et peut commettre des erreurs."   
+"Nous ne sommes pas responsables des conséquences qui découlent de votre utilisation de Copilot ou de la confiance que vous lui accordez."
 
 ---
 

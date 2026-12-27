@@ -36,7 +36,7 @@ in_menu: true
 "Généré par IA, à titre indicatif uniquement"   
 
 ---  
-[Mistral small 3.2.](https://fr.support.ecosia.org/article/1008-recherche-ia){:target="_blank"} (27 décembre 2026) :   
+[Mistral small 3.2. sur Ecosia](https://fr.support.ecosia.org/article/1008-recherche-ia){:target="_blank"} (27 décembre 2026) :   
 "Nous recommandons de vérifier les informations importantes et encourageons les utilisateurs à être conscients des limites de l'IA générative."   
 
 --- 

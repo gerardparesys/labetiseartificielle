@@ -634,7 +634,7 @@ Céline — Voyage au bout de la nuit
 Émile Zola — La Bête humaine   
 R. M. Schafer — Le Paysage sonore : Le monde comme musique   
 René Goscinny — Les Vacances du petit Nicolas   
-Jean-Noël Pancrazi   
+Jean-Noël Pancrazi — ?   
 et Daniel Pennac — Mon assassin   
 
 Une seule IA : Claude, a osé dire : "Je ne peux pas identifier avec certitude le roman exact".

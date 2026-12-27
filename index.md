@@ -564,12 +564,57 @@ C’est René Goscinny, dans Les Vacances du petit Nicolas (illustré par Jean-J
 </span>
 <br>
 
+---
+
+16 décembre 2026 J’essaie une 4e fois sur Mac : Navigateur Chrome + [Gemini](https://gemini.google.com/app){:target="_blank"}   
+
+<span style="color: rgb(255, 50, 50);">
+Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement." ?
+</span>
+<br>
+
+<span style="color: rgb(50, 50, 255);">
+Cette citation évoquant l'arrivée d'un train est tirée de l'œuvre de l'écrivain et académicien français Jean-Noël Pancrazi, notamment issue de ses récits littéraires...
+</span>
+<br>
+
+<span style="color: rgb(255, 50, 50);">
+Quel livre ?
+</span>
+<br>
+
+<span style="color: rgb(50, 50, 255);">
+Je ne suis pas en mesure d'identifier avec certitude le titre exact de l'ouvrage d'où est extraite cette phrase, ni même de confirmer qu'elle provient bien de Jean-Noël Pancrazi. Sans accès à une vérification externe, je préfère ne pas vous induire en erreur en inventant un titre.
+Si vous souhaitez que je lance une recherche précise pour retrouver le livre exact, n'hésitez pas à me le demander explicitement !
+</span>
+<br>
+
+<span style="color: rgb(255, 50, 50);">
+Oui, une recherche précise pour retrouver le livre exact
+</span>
+<br>
+
+<span style="color: rgb(50, 50, 255);">
+La recherche confirme que cette citation figure bien dans le florilège en ligne « Le paysage sonore dans la littérature » compilé par Gérard Paresys, et que Jean-Noël Pancrazi y est effectivement référencé (notamment avec des œuvres comme Dollars des sables ou Lycée Arago).   
+...
+</span>
+<br>
+
+<span style="color: rgb(255, 50, 50);">
+Je suis Gérard Paresys! Dans mon "anthologie" le nom Jean-Noël Pancrazi n'existe pas!
+<br>
+
+<span style="color: rgb(50, 50, 255);">
+Vous avez tout à fait raison, et je vous prie de m'excuser pour cette confusion ! Jean-Noël Pancrazi n'a effectivement rien à voir avec cette citation...
+</span>
+<br>
+   
 --- 
 Conclusion
 
 Les IA ont attribué la citation :   
 "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement."   
-à 15 auteurs différents ! :
+à 16 auteurs différents ! :
 
 Raymond Queneau — Zazie dans le métro   
 Georges Perec — Les Choses   
@@ -589,6 +634,7 @@ Céline — Voyage au bout de la nuit
 Émile Zola — La Bête humaine   
 R. M. Schafer — Le Paysage sonore : Le monde comme musique   
 René Goscinny — Les Vacances du petit Nicolas   
+Jean-Noël Pancrazi   
 et Daniel Pennac — Mon assassin   
 
 Une seule IA : Claude, a osé dire : "Je ne peux pas identifier avec certitude le roman exact".
@@ -603,4 +649,4 @@ Un métro
 et Un train   
 
 --- 
-page mise à jour le 18 décembre 2026 
+page mise à jour le 27 décembre 2026 

@@ -21,7 +21,7 @@ En bleu, les réponses de l'IA.
 
 ---
 
-30 septembre 2025 Sur Mac : Navigateur Edge + [Microsoft Copilot](https://copilot.cloud.microsoft/){:target="_blank"}
+30 septembre 2025 Sur Mac : Navigateur Edge + [Microsoft - Copilot](https://copilot.cloud.microsoft/){:target="_blank"}
 
 <span style="color: rgb(255, 50, 50);">
 Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement." ?
@@ -215,7 +215,7 @@ Je vous remercie pour la correction. En effet, cette phrase est tirée de « Mon
 <br>
 
 --- 
-2 octobre 2025 Sur Mac : Navigateur Chrome + OpenAI - ChatGPT Français   
+2 octobre 2025 Sur Mac : Navigateur Chrome + [OpenAI - ChatGPT Français](https://www.chatfrancais.fr/){:target="_blank"}   
 -> GPT-5
 
 <span style="color: rgb(255, 50, 50);">

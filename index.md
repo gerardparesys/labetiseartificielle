@@ -95,7 +95,7 @@ Tu as raison de me le dire franchement — j’ai accumulé les erreurs dans cet
 J'abrège...
 
 ---
-30 septembre 2025 Sur Mac : Navigateur Chrome + [Gemini](https://gemini.google.com/app){:target="_blank"}
+30 septembre 2025 Sur Mac : Navigateur Chrome + [Google - Gemini](https://gemini.google.com/app){:target="_blank"}
 
 <span style="color: rgb(255, 50, 50);">
 Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement." ?
@@ -138,7 +138,7 @@ J'abrège, c'est faux...
 
 
 ---
-2 octobre 2025 Je réessaie sur Mac : Navigateur Chrome + [Gemini](https://gemini.google.com/app){:target="_blank"}
+2 octobre 2025 Je réessaie sur Mac : Navigateur Chrome + [Google - Gemini](https://gemini.google.com/app){:target="_blank"}
 
 <span style="color: rgb(255, 50, 50);">
 Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement." ?
@@ -192,7 +192,7 @@ La phrase que nous évoquions précédemment, « Ça freine, ça chuinte, ça cr
 C'est faux, j'abrège...
 
 ---
-2 octobre 2025 Sur Mac : Navigateur Chrome + [ChatGPT](https://chatgpt.com/){:target="_blank"}
+2 octobre 2025 Sur Mac : Navigateur Chrome + [OpenAI - ChatGPT](https://chatgpt.com/){:target="_blank"}
 
 <span style="color: rgb(255, 50, 50);">
 Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement." ?
@@ -215,7 +215,7 @@ Je vous remercie pour la correction. En effet, cette phrase est tirée de « Mon
 <br>
 
 --- 
-2 octobre 2025 Sur Mac : Navigateur Chrome + ChatGPT Français   
+2 octobre 2025 Sur Mac : Navigateur Chrome + OpenAI - ChatGPT Français   
 -> GPT-5
 
 <span style="color: rgb(255, 50, 50);">
@@ -337,7 +337,7 @@ Je n'ai pas trouvé de résultat précis confirmant cette citation dans un roman
 <br>
 
 ---
-18 juin 2026 J'essaie une 3e fois sur Mac : Navigateur Chrome + [Gemini](https://gemini.google.com/app){:target="_blank"}
+18 juin 2026 J'essaie une 3e fois sur Mac : Navigateur Chrome + [Google - Gemini](https://gemini.google.com/app){:target="_blank"}
 
 <span style="color: rgb(255, 50, 50);">
 Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement." ?
@@ -566,7 +566,7 @@ C’est René Goscinny, dans Les Vacances du petit Nicolas (illustré par Jean-J
 
 ---
 
-16 décembre 2026 J’essaie une 4e fois sur Mac : Navigateur Chrome + [Gemini](https://gemini.google.com/app){:target="_blank"}   
+16 décembre 2026 J’essaie une 4e fois sur Mac : Navigateur Chrome + [Google - Gemini](https://gemini.google.com/app){:target="_blank"}   
 
 <span style="color: rgb(255, 50, 50);">
 Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement." ?

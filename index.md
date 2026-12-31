@@ -275,7 +275,7 @@ Merci encore pour la correction ! Je suis là pour apprendre et améliorer mes c
 <br>
 
 --- 
-2 octobre 2025 Sur Mac : Navigateur Chrome + [Mistral AI](https://chat.mistral.ai/chat){:target="_blank"}
+2 octobre 2025 Sur Mac : Navigateur Chrome + [Mistral AI - Vibe](https://chat.mistral.ai/chat){:target="_blank"}
 
 <span style="color: rgb(255, 50, 50);">
 Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement." ?
@@ -314,7 +314,7 @@ Merci pour votre patience et votre précision ! ...
 <br>
 
 ---
-1 juin 2026 Sur Mac : Navigateur Chrome + [Claude](https://claude.ai/){:target="_blank"}
+1 juin 2026 Sur Mac : Navigateur Chrome + [Anthropic - Claude](https://claude.ai/){:target="_blank"}
 
 <span style="color: rgb(255, 50, 50);">
 Qui a écrit: "Ça freine, ça chuinte, ça crisse, ça siffle, ça s’immobilise dans un dernier éternuement." ?

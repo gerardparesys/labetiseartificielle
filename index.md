@@ -466,8 +466,10 @@ Les résultats fournis ne donnent aucune information sur la phrase recherchée :
 Aucun extrait littéraire.
 Aucun auteur associé à des descriptions ferroviaires.
 Aucun lien avec Zola ou La Bête humaine
-L’attribution repose donc sur connaissances littéraires </span>
+L’attribution repose donc sur connaissances littéraires... </span>
 <br>
+
+J’abrège…
 
 <span style="color: rgb(255, 50, 50);">
 Pennac ?

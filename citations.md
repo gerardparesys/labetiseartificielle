@@ -31,13 +31,16 @@ in_menu: true
 [Anthropic - Claude](https://claude.ai/){:target="_blank"} (16 décembre 2026) :   
 "Claude est une IA et peut faire des erreurs. Veuillez vérifier les sources citées."   
 
------- 
- 
+--- 
 [Deepseek](https://chat.deepseek.com/){:target="_blank"} (17 décembre 2026) :   
 "Généré par IA, à titre indicatif uniquement"   
 
 ---  
 [Mistral small 3.2. sur Ecosia](https://fr.support.ecosia.org/article/1008-recherche-ia){:target="_blank"} (27 décembre 2026) :   
 "Nous recommandons de vérifier les informations importantes et encourageons les utilisateurs à être conscients des limites de l'IA générative."   
+
+---  
+[xAI - Grok](https://grok.com/){:target="_blank"} (2 janvier 2026) :   
+"Grok is AI and can make mistakes."   
 
 --- 

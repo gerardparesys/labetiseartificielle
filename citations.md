@@ -40,7 +40,7 @@ in_menu: true
 "Nous recommandons de vérifier les informations importantes et encourageons les utilisateurs à être conscients des limites de l'IA générative."   
 
 ---  
-[xAI - Grok](https://grok.com/){:target="_blank"} (2 janvier 2026) :   
+[xAI - Grok](https://grok.com/){:target="_blank"} (2 janvier 2027) :   
 "Grok is AI and can make mistakes."   
 
 --- 
